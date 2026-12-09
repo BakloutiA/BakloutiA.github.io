@@ -219,3 +219,22 @@ footer { background:#151412; }
 .lang:hover { background:var(--a1); color:#14110a !important; }
 @media (max-width:820px) { nav a.lang { border:1px solid var(--a1) !important; align-self:flex-start; margin-top:.8rem; padding:.3rem .9rem !important; } }
 .brand { white-space:nowrap; letter-spacing:-.01em; }
+
+/* v13: recruiter-focused hero, photo, social links, project proof */
+.hero { grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:3rem; }
+.hero-photo { width:100%; max-width:330px; aspect-ratio:4/5; height:auto; object-fit:cover; justify-self:end; border-radius:22px; border:1px solid #ffd93d44; box-shadow:0 24px 60px #0009, 0 0 0 6px #ffd93d14; animation:float 7s ease-in-out infinite; }
+.social { display:flex; flex-wrap:wrap; gap:1.3rem; margin:0; color:var(--muted); font-size:.95rem; }
+.social a { color:var(--text); font-weight:500; }
+.social a:hover { color:var(--a1); }
+.social span { display:inline-flex; align-items:center; }
+.card > p b { color:var(--text); font-weight:600; }
+.card > p:not(.meta):not(.chips) { margin:0 0 .55rem; }
+.card .chips { margin-top:auto; padding-top:.6rem; }
+.proof a { font-weight:600; color:var(--a1); }
+.mail-address a { color:inherit; }
+@media (max-width:820px) {
+  .hero { grid-template-columns:1fr; }
+  .hero-photo { order:-1; justify-self:start; max-width:150px; border-radius:18px; }
+  .hero > * { min-width:0; }
+  .hero .cta .btn { padding:.7rem 1.1rem; }
+}
